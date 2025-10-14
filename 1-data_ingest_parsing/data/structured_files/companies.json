@@ -1,0 +1,52 @@
+{
+  "companies": [
+    {
+      "id": 1,
+      "name": "TechNova Inc.",
+      "industry": "Software Development",
+      "location": "San Francisco, CA",
+      "employees": [
+        {
+          "id": 101,
+          "first_name": "Alice",
+          "last_name": "Johnson",
+          "role": "Software Engineer",
+          "email": "alice.johnson@technova.com",
+          "salary": 95000
+        },
+        {
+          "id": 102,
+          "first_name": "David",
+          "last_name": "Lee",
+          "role": "Product Manager",
+          "email": "david.lee@technova.com",
+          "salary": 115000
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "GreenWorld Energy",
+      "industry": "Renewable Energy",
+      "location": "Austin, TX",
+      "employees": [
+        {
+          "id": 201,
+          "first_name": "Maria",
+          "last_name": "Gomez",
+          "role": "Project Engineer",
+          "email": "maria.gomez@greenworld.com",
+          "salary": 87000
+        },
+        {
+          "id": 202,
+          "first_name": "Jake",
+          "last_name": "Miller",
+          "role": "Operations Manager",
+          "email": "jake.miller@greenworld.com",
+          "salary": 99000
+        }
+      ]
+    }
+  ]
+}

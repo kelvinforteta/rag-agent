@@ -1,0 +1,4 @@
+
+Relationship Between AI, ML, and DL
+
+Artificial Intelligence is the broadest concept, encompassing all efforts to make machines think and act intelligently. Within AI, Machine Learning focuses on enabling systems to learn patterns from data. Deep Learning, in turn, is a subset of ML that uses large neural networks to process vast and complex datasets. For example, AI is the overall field, ML is the method enabling computers to learn, and DL provides the advanced architectures driving modern breakthroughs in vision, speech, and text. Neural networks are the core structures within deep learning that make this possible. Together, these technologies form the foundation of today’s intelligent systems—from recommendation engines to autonomous drones. The synergy between them defines the modern AI revolution, where data, computing power, and algorithmic innovation continuously expand the boundaries of machine capability.

@@ -1,0 +1,25 @@
+langchain
+langchain-groq
+langchain-community
+faiss-cpu
+#faiss-gpu
+tiktoken
+chromadb
+pypdf
+python-dotenv
+pandas
+pymupdf
+python-docx
+docx2txt
+unstructured[docx]
+openpyxl
+matplotlib
+
+## Embedding Models
+langchain-huggingface
+sentence-transformers
+
+
+# online vector db
+langchain-astradb
+langchain-pinecone

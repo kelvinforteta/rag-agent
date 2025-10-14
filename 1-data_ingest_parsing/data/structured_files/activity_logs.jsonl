@@ -1,0 +1,3 @@
+{"id": 1, "timestamp": "2025-10-10T09:30:00Z", "company_id": 1, "employee_id": 101, "event_type": "LOGIN", "description": "Alice Johnson logged into the internal HR system", "ip_address": "10.0.0.5"}
+{"id": 2, "timestamp": "2025-10-10T09:45:12Z", "company_id": 1, "employee_id": 102, "event_type": "FILE_UPLOAD", "description": "David Lee uploaded a project report to /projects/q4/", "file_name": "q4_roadmap.pdf"}
+{"id": 3, "timestamp": "2025-10-10T10:01:42Z", "company_id": 2, "employee_id": 201, "event_type": "MEETING_JOINED", "description": "Maria Gomez joined the weekly operations meeting", "meeting_url": "https://meet.greenworld.com/ops-weekly"}
