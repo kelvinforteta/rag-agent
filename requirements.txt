@@ -18,6 +18,8 @@ matplotlib
 ## Embedding Models
 langchain-huggingface
 sentence-transformers
+langchain-experimental
+rank_bm25
 
 
 # online vector db
